@@ -4,7 +4,7 @@
 
 Convierte un Raspberry Pi en una cajita de IPTV para tu televisor: se enciende y vuelve sola al último canal, se maneja con el control del TV o desde el teléfono, y se actualiza sola con paquetes firmados.
 
-Aquí están la **imagen para instalarlo** y las **actualizaciones**. La versión actual de la app es la **1.0.18**.
+Aquí están la **imagen para instalarlo** y las **actualizaciones**. La versión actual de la app es la **1.0.19**.
 
 ## Qué hace
 
@@ -17,6 +17,7 @@ Aquí están la **imagen para instalarlo** y las **actualizaciones**. La versió
 - **Proyectar:** fotos, videos en loop, carteles con QR y presentaciones en el TV.
 - **Pizarra:** dibujar en el TV desde el teléfono o la tableta, sobre un color, una cancha o una foto.
 - **Juegos:** *Stop*, cada quien desde su teléfono, entrando con un QR.
+- **AirPlay:** duplica la pantalla de un iPhone, iPad o Mac en el TV. Viene apagado hasta que lo actives en Ajustes.
 - **Enciende y apaga el TV** por HDMI-CEC.
 
 ## Instalarlo por primera vez
@@ -151,6 +152,5 @@ Tus canales, favoritos y ajustes se conservan al actualizar.
 ## Sobre este repositorio
 
 - La imagen para grabar está en el release [`imagen-1.0.7`](https://github.com/egar151/IPTV-releases/releases/tag/imagen-1.0.7).
-- AirPlay (duplicar la pantalla de un iPhone, iPad o Mac) necesita la imagen 1.0.14 o más nueva, que todavía no está publicada aquí; no llega con una actualización.
 - Los demás releases (`v1.0.x`) son los paquetes de actualización que los equipos descargan solos: `iptv-app-<versión>.tar.gz`, `manifest.json` y su firma `manifest.json.sig`. No hace falta descargarlos a mano.
 - Este repositorio no contiene código fuente.

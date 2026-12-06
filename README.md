@@ -4,7 +4,7 @@
 
 Turn a Raspberry Pi into a small IPTV box for your TV: it powers on and returns to the last channel by itself, you control it with the TV remote or from your phone, and it updates itself with signed packages.
 
-This repository holds the **image to install it** and the **updates**. The current app version is **1.0.18**.
+This repository holds the **image to install it** and the **updates**. The current app version is **1.0.19**.
 
 The device's own screens and menus are in Spanish. This guide gives each label as it appears, with its meaning.
 
@@ -19,6 +19,7 @@ The device's own screens and menus are in Spanish. This guide gives each label a
 - **Project:** photos, looping videos, signs with a QR code, and slideshows on the TV.
 - **Whiteboard:** draw on the TV from a phone or tablet, over a plain color, a sports court or a photo.
 - **Games:** *Stop* (the categories word game), each player on their own phone, joining with a QR code.
+- **AirPlay:** mirror the screen of an iPhone, iPad or Mac on the TV. It is off until you turn it on in Ajustes (Settings).
 - **Turns the TV on and off** over HDMI-CEC.
 
 ## Installing it for the first time
@@ -153,6 +154,5 @@ Your channels, favorites and settings are kept when you update.
 ## About this repository
 
 - The image to flash is in the [`imagen-1.0.7`](https://github.com/egar151/IPTV-releases/releases/tag/imagen-1.0.7) release.
-- AirPlay (mirroring the screen of an iPhone, iPad or Mac) needs image 1.0.14 or newer, which is not published here yet; it does not arrive with an update.
 - The other releases (`v1.0.x`) are the update packages that devices download by themselves: `iptv-app-<version>.tar.gz`, `manifest.json` and its signature `manifest.json.sig`. There is no need to download them by hand.
 - This repository contains no source code.
